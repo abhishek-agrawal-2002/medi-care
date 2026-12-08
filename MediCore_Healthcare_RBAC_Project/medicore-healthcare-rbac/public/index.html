@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MediCore | Healthcare Workspace</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand"><div class="brand-mark">✚</div><div><strong>MediCore</strong><small>CARE PLATFORM</small></div></div>
+      <div class="side-label">WORKSPACE</div><nav id="nav"><a class="active">Overview</a><a>Appointments</a><a>Records</a><a>Lab results</a><a>Billing</a></nav>
+      <div class="sidebar-bottom"><div class="secure"><span>●</span> Secure workspace</div><small>Demo environment · v1.0</small></div>
+    </aside>
+    <main class="main">
+      <header class="topbar"><div><span class="eyebrow">HEALTHCARE MANAGEMENT</span><h1 id="page-title">Good day</h1></div><div class="top-actions"><span class="live"><i></i> System operational</span><div id="user-chip" class="user-chip">Guest</div><button id="logout" class="logout hidden">Sign out</button></div></header>
+      <section id="login-view" class="login-wrap">
+        <div class="login-copy"><span class="pill">ROLE-BASED ACCESS CONTROL</span><h2>One platform.<br><em>Every care team.</em></h2><p>A secure, connected workspace designed around the people delivering and receiving care.</p><div class="login-stats"><div><b>06</b><small>Role experiences</small></div><div><b>API</b><small>Server-side access</small></div><div><b>24/7</b><small>Demo availability</small></div></div></div>
+        <form id="login-form" class="login-card"><div class="card-icon">✚</div><h2>Welcome back</h2><p>Sign in to your MediCore workspace.</p><label>Email address</label><input id="email" type="email" required value="patient@medicore.test"><label>Password</label><input id="password" type="password" required value="Patient@123"><button class="primary" type="submit">Sign in to workspace <span>→</span></button><div id="login-error" class="error"></div><details><summary>Demo accounts</summary><small>Patient: patient@medicore.test / Patient@123<br>Clinician: clinician@medicore.test / Doctor@123<br>Reception: reception@medicore.test / Reception@123<br>Lab: lab@medicore.test / Lab@123<br>Billing: billing@medicore.test / Billing@123<br>Admin: admin@medicore.test / Admin@123</small></details></form>
+      </section>
+      <section id="dashboard" class="hidden">
+        <div class="welcome-row"><div><span class="eyebrow">YOUR WORKSPACE</span><h2 id="welcome-title">Overview</h2><p id="welcome-desc">A quick view of your healthcare workspace.</p></div><span id="role-pill" class="role-pill">PATIENT</span></div>
+        <div id="metrics" class="metrics"></div>
+        <div class="content-grid"><section class="panel"><div class="panel-head"><div><span class="eyebrow">WORKSPACE DATA</span><h3 id="table-title">Recent activity</h3></div><span class="panel-tag">LIVE API</span></div><div id="data-area"></div></section><section class="panel insight"><span class="eyebrow">ACCESS & PRIVACY</span><h3>Privacy by design</h3><p>Information is filtered by your signed-in role and record relationship on the server—not just hidden in the interface.</p><div class="privacy-line"><span class="check">✓</span><div><b>Role permissions</b><small>Every protected endpoint checks access.</small></div></div><div class="privacy-line"><span class="check">✓</span><div><b>Record relationship</b><small>Patients and clinicians are scope-limited.</small></div></div><div class="privacy-line"><span class="check">✓</span><div><b>Safe responses</b><small>No passwords or stack traces in API output.</small></div></div><div class="notice">Demo only: all records are synthetic. Do not enter real patient information.</div></section></div>
+        <section id="action-panel" class="panel action-panel hidden"><div class="panel-head"><div><span class="eyebrow">QUICK ACTION</span><h3 id="action-title">Create appointment</h3></div></div><form id="action-form" class="action-form"><input name="patientId" placeholder="Patient ID (e.g. p-100)" required><input name="clinicianId" placeholder="Clinician user ID (e.g. u-doc-1)" required><input name="date" type="date" required><input name="time" type="time" required><input name="reason" placeholder="Reason for visit" required><button class="primary" type="submit">Create appointment</button></form><div id="action-message" class="error"></div></section>
+      </section>
+      <footer>© 2026 MediCore Healthcare Workspace <span>Built for secure, role-aware care coordination</span></footer>
+    </main>
+  </div>
+  <script src="/app.js"></script>
+</body></html>
